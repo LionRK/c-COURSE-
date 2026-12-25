@@ -32,9 +32,9 @@ bool isAccepted (stInfo info)
 
 }
 
-void printResult (bool isAccepted)
+void printResult (stInfo info)
 {
-    if (isAccepted == true)
+    if (isAccepted (info))
     {std::cout << std::endl << "Hired!\n";}
     else
     {std::cout << std::endl << "Rejected\n";}
@@ -42,7 +42,7 @@ void printResult (bool isAccepted)
 
 int main()
 {
-    printResult(isAccepted(readInfo()));
+    printResult(readInfo());
 
     return 0;
 }
